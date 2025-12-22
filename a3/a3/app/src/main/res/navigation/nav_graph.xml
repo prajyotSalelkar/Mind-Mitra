@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/chatFragment">
+
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="com.example.mind_haven.ui.ChatFragment"
+        android:label="Chat"/>
+    <fragment
+        android:id="@+id/toolsFragment"
+        android:name="com.example.mind_haven.ui.ToolsFragment"
+        android:label="Tools"/>
+    <fragment
+        android:id="@+id/breathFragment"
+        android:name="com.example.mind_haven.ui.BreathFragment"
+        android:label="Box Breathing"/>
+</navigation>

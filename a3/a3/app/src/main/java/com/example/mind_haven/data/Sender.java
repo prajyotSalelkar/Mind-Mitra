@@ -1,0 +1,1 @@
+package com.example.mind_haven.data; public enum Sender { USER, BOT }

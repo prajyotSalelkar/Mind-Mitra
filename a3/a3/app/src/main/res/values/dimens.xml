@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Height of bottom navigation (adjust if your nav is taller) -->
+    <dimen name="bottom_nav_height">56dp</dimen>
+
+    <!-- Max width for chat bubbles (used in item_message_* layout) -->
+    <dimen name="chat_bubble_max_width">320dp</dimen>
+</resources>

@@ -1,0 +1,49 @@
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#7C4DFF</color>
+    <color name="primary_light">#B47CFF</color>
+    <color name="primary_dark">#5E35B1</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#42A5F5</color>
+    <color name="secondary_light">#80D6FF</color>
+    <color name="secondary_dark">#0077C2</color>
+
+    <!-- Accent Colors -->
+    <color name="accent">#FF6B9D</color>
+    <color name="success">#66BB6A</color>
+    <color name="warning">#FFA726</color>
+
+    <!-- Chat Bubbles - Enhanced -->
+    <color name="chat_bot_bg">#F3E5F5</color>
+    <color name="chat_user_bg">#E1F5FE</color>
+    <color name="chat_bot_text">#4A148C</color>
+    <color name="chat_user_text">#01579B</color>
+    <color name="chat_stroke">#00000010</color>
+
+    <!-- Mood Colors -->
+    <color name="mood_sad">#FF6B6B</color>
+    <color name="mood_neutral">#FFD93D</color>
+    <color name="mood_happy">#6BCF7F</color>
+
+    <!-- Background -->
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F5F5</color>
+
+    <!-- Original gradient colors -->
+    <color name="app_gradient_start">#F0E7FF</color>
+    <color name="app_gradient_end">#E3F2FD</color>
+    <!-- Base Colors -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Material Purple (for Sign-in pages) -->
+    <color name="purple_500">#7C4DFF</color>
+    <color name="purple_700">#5E35B1</color>
+    <color name="purple_200">#B47CFF</color>
+
+    <!-- Teal Colors -->
+    <color name="teal_200">#42A5F5</color>
+    <color name="teal_700">#0077C2</color>
+</resources>

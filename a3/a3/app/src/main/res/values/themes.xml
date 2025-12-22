@@ -1,0 +1,17 @@
+<resources>
+    <style name="Theme.Mind_haven" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Brand colors (feel free to tweak) -->
+        <item name="colorPrimary">#6750A4</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#7D5260</item>
+        <item name="colorTertiary">#386A20</item>
+
+        <!-- Surfaces -->
+        <item name="colorSurface">#FBF8FE</item>
+        <item name="colorOnSurface">#1D192B</item>
+
+        <!-- System bars -->
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+    </style>
+</resources>

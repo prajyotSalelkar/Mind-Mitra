@@ -1,0 +1,10 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/chatFragment"
+        android:title="Chat"
+        android:icon="@android:drawable/ic_menu_send"/>
+    <item
+        android:id="@+id/toolsFragment"
+        android:title="Tools"
+        android:icon="@android:drawable/ic_menu_info_details"/>
+</menu>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:orientation="vertical" android:padding="16dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingBottom="@dimen/bottom_nav_height">
+
+        <!-- Section Header -->
+        <TextView
+            android:text="Mental Health Tools"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Box Breathing Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:padding="20dp"
+                android:orientation="vertical"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_gradient_1">
+
+                <TextView android:text="Box Breathing" android:textStyle="bold"
+                    android:textSize="20sp"
+                    android:textColor="@color/primary_dark"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                <TextView android:text="4-4-4-4 Technique"
+                    android:textSize="14sp"
+                    android:textColor="@color/primary"
+                    android:layout_marginBottom="8dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                <TextView android:text="Calm your nervous system and reduce anxiety in just 1 minute with this simple breathing exercise."
+                    android:textSize="15sp"
+                    android:lineSpacingExtra="2dp"
+                    android:layout_marginBottom="16dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                <TextView android:text="\u23F1\uFE0F ~1 minute"
+                    android:textSize="13sp"
+                    android:textColor="@color/secondary"
+                    android:layout_marginBottom="12dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/openBreath"
+                    android:text="Start Exercise"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Grounding Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:padding="20dp"
+                android:orientation="vertical"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_gradient_2">
+
+                <TextView android:text="5-4-3-2-1 Grounding" android:textStyle="bold"
+                    android:textSize="20sp"
+                    android:textColor="@color/primary_dark"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                <TextView android:text="Mindfulness Technique"
+                    android:textSize="14sp"
+                    android:textColor="@color/success"
+                    android:layout_marginBottom="8dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                <TextView android:text="Use your five senses to ground yourself in the present moment and reduce anxiety."
+                    android:textSize="15sp"
+                    android:lineSpacingExtra="2dp"
+                    android:layout_marginBottom="12dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                <TextView android:text="Notice:\n5 things you see\n4 things you feel\n3 things you hear\n2 things you smell\n1 thing you taste"
+                    android:textSize="13sp"
+                    android:lineSpacingExtra="4dp"
+                    android:layout_marginBottom="16dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                <TextView android:text="\u23F1\uFE0F ~3-5 minutes"
+                    android:textSize="13sp"
+                    android:textColor="@color/success"
+                    android:layout_marginBottom="12dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/groundingBtn"
+                    android:text="Guide Me"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>
